@@ -15,7 +15,7 @@ This project involved designing and implementing a robust network solution with 
 
 ## Repository Contents
 
-*   **`network.pkt`**: The Cisco Packet Tracer simulation file, demonstrating the physical layout and logical configuration of the network.
+*   **`networkclone.pkt`**: The Cisco Packet Tracer simulation file, demonstrating the physical layout and logical configuration of the network.
 *   **`network.docx`**: The detailed project document, outlining the network design, implementation steps, security measures, performance optimization, and other services. This document includes:
     *   Project Summary
     *   Network Design (Kathmandu Branch, Physical Layout, VLAN/IP Distribution)
@@ -43,4 +43,4 @@ This project involved designing and implementing a robust network solution with 
 
 ## Contact
 
-For any questions or further information, please contact kismatkunwar89@Gmail.com
+For any questions or further information, please contact kismatkunwar89@Gmail.com# NetworkProject
